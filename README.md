@@ -25,4 +25,8 @@
 
 Uygulama iki sayı arasında tek işlem için tasarlanmıştır. Art arda işlem girildiğinde ara değerler toplanır; bu nedenle yeni bir hesaba başlamadan önce `C` tuşuna basılmalıdır.
 
+## Lisans
+
+Bu proje [MIT](LICENSE) lisansıyla paylaşılmıştır.
+
 **Geliştirici:** [İsmail Esat Uçmak](https://github.com/ismailesatucmak)
