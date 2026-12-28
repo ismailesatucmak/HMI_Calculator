@@ -1,5 +1,7 @@
-# AİR HMI HESAP MAKİNESİ #
+# AirHMI Hesap Makinesi
 
-Üreticiliğini Air HMI markasının yaptığı ve IDE'sini Neva Mühendislik ve Bilişim Sistemleri nin yaptığı HMI ekranlarda çalışabilen bir basit hesap makinesi.
+AirHMI dokunmatik ekranlar için hazırlanan hesap makinesi projesine ayrılmış depodur.
 
-[Air HMI ile ilgili her şeye burdan ulaşabilirsiniz.](https://tr.airhmi.com/?gad_source=1&gclid=Cj0KCQjwv7O0BhDwARIsAC0sjWMvWfckjbYz8lCaZNfbj2y1PjIwfrxAAREF-xYBik4JjNwl7SsEKu4aAlE8EALw_wcB)
+> **Depo durumu:** Depoda şu anda bulunan dosyalar, [HMI_AutoIrrigation-Feeding](https://github.com/ismailesatucmak/HMI_AutoIrrigation-Feeding) projesinin dosyalarıyla aynıdır. Hesap makinesinin kaynak dosyaları henüz eklenmemiştir.
+
+**Geliştirici:** [İsmail Esat Uçmak](https://github.com/ismailesatucmak)
