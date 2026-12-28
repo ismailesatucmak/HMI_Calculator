@@ -1,0 +1,1463 @@
+﻿800:480;2
+<?xml version="1.0" encoding="utf-8"?>
+<AirPanelPC>
+  <Controls ID="Options">
+    <DeviceComPort>
+    </DeviceComPort>
+    <DeviceBautRate>115200</DeviceBautRate>
+    <UploadInterface>ttl</UploadInterface>
+    <ofs>Screen1</ofs>
+    <StartVideoStorage>Flash</StartVideoStorage>
+  </Controls>
+  <Controls ID="Screen">
+    <OnStart>
+    </OnStart>
+    <Functions>
+    </Functions>
+    <BgColor>-16777216</BgColor>
+    <Name>Screen1</Name>
+    <Rotate>Vertical</Rotate>
+    <Background_Image>
+    </Background_Image>
+    <BackgroundPictureHex>
+    </BackgroundPictureHex>
+  </Controls>
+  <Controls ID="EVariable">
+    <name>EVar3</name>
+    <Left>227</Left>
+    <Top>0</Top>
+    <Data>
+    </Data>
+    <Type>float</Type>
+    <Locked>False</Locked>
+    <Modifiers>Private</Modifiers>
+  </Controls>
+  <Controls ID="EVariable">
+    <name>EVar4</name>
+    <Left>171</Left>
+    <Top>0</Top>
+    <Data>
+    </Data>
+    <Type>String</Type>
+    <Locked>False</Locked>
+    <Modifiers>Private</Modifiers>
+  </Controls>
+  <Controls ID="EVariable">
+    <name>ReturnPage</name>
+    <Left>115</Left>
+    <Top>0</Top>
+    <Data>
+    </Data>
+    <Type>String</Type>
+    <Locked>False</Locked>
+    <Modifiers>Public</Modifiers>
+  </Controls>
+  <Controls ID="EVariable">
+    <name>EVar2</name>
+    <Left>59</Left>
+    <Top>0</Top>
+    <Data>
+    </Data>
+    <Type>int</Type>
+    <Locked>False</Locked>
+    <Modifiers>Private</Modifiers>
+  </Controls>
+  <Controls ID="EVariable">
+    <name>EVar1</name>
+    <Left>3</Left>
+    <Top>0</Top>
+    <Data>
+    </Data>
+    <Type>int</Type>
+    <Locked>False</Locked>
+    <Modifiers>Private</Modifiers>
+  </Controls>
+  <Controls ID="EButton">
+    <name>0</name>
+    <Left>165</Left>
+    <Top>700</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>0</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 0;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>1</name>
+    <Left>10</Left>
+    <Top>600</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>1</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 1;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>2</name>
+    <Left>165</Left>
+    <Top>600</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>2</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 2;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>3</name>
+    <Left>320</Left>
+    <Top>600</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>3</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 3;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>4</name>
+    <Left>10</Left>
+    <Top>500</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>4</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 4;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>5</name>
+    <Left>165</Left>
+    <Top>500</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>5</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 5;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>6</name>
+    <Left>320</Left>
+    <Top>500</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>6</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 6;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>7</name>
+    <Left>10</Left>
+    <Top>400</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>7</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 7;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>8</name>
+    <Left>166</Left>
+    <Top>400</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>8</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 8;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>9</name>
+    <Left>320</Left>
+    <Top>400</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>9</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+
+char data[200];
+int a = 0;
+int b = 9;
+int c = 0;
+VarGet("EVar1",&amp;a);
+
+
+if(a != 0)
+{
+  sprintf(data,"%d%d",a,b);
+  Convert_StringToInt(data,&amp;c);
+  VarSeti("EVar1",c);
+  LabelSeti("ELabel1",c);
+}
+else
+{
+  VarSeti("EVar1",b);
+  LabelSeti("ELabel1",b);
+}
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>EButton11</name>
+    <Left>10</Left>
+    <Top>300</Top>
+    <Width>100</Width>
+    <Height>60</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>/</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>22</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+#include "string.h"
+
+LabelSets("ELabel2","/");
+
+char opt = '/';
+char data[200];
+
+VarGet("EVar4",data);
+
+VarSet("EVar4",&amp;opt);
+
+int e = 0;
+int a = 0;
+int b = 0;
+char c[20];
+VarGet("EVar1",&amp;a);
+VarGet("EVar2",&amp;b);
+e = a+b;
+LabelSeti("ELabel6",e);
+VarSeti("EVar2",e);
+a = 0;
+VarSeti("EVar1",a);
+LabelSeti("ELabel1",a);
+
+
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>EButton12</name>
+    <Left>370</Left>
+    <Top>300</Top>
+    <Width>100</Width>
+    <Height>60</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>-</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>22</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+#include "string.h"
+
+LabelSets("ELabel2","-");
+
+char opt = '-';
+char data[200];
+
+VarGet("EVar4",data);
+
+VarSet("EVar4",&amp;opt);
+
+int e = 0;
+int a = 0;
+int b = 0;
+char c[20];
+VarGet("EVar1",&amp;a);
+VarGet("EVar2",&amp;b);
+e = a+b;
+LabelSeti("ELabel6",e);
+VarSeti("EVar2",e);
+a = 0;
+VarSeti("EVar1",a);
+LabelSeti("ELabel1",a);
+
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>EButton13</name>
+    <Left>250</Left>
+    <Top>300</Top>
+    <Width>100</Width>
+    <Height>60</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>+</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>22</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+#include "string.h"
+
+LabelSets("ELabel2","+");
+
+char opt = '+';
+char data[200];
+
+VarGet("EVar4",data);
+
+VarSet("EVar4",&amp;opt);
+
+int e = 0;
+int a = 0;
+int b = 0;
+char c[20];
+VarGet("EVar1",&amp;a);
+VarGet("EVar2",&amp;b);
+e = a+b;
+LabelSeti("ELabel6",e);
+VarSeti("EVar2",e);
+a = 0;
+VarSeti("EVar1",a);
+LabelSeti("ELabel1",a);
+
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>EButton14</name>
+    <Left>130</Left>
+    <Top>300</Top>
+    <Width>100</Width>
+    <Height>60</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>x</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>22</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "stdlib.h"
+#include "string.h"
+
+LabelSets("ELabel2","*");
+
+char opt = '*';
+char data[200];
+
+VarGet("EVar4",data);
+
+VarSet("EVar4",&amp;opt);
+
+int e = 0;
+int a = 0;
+int b = 0;
+char c[20];
+VarGet("EVar1",&amp;a);
+VarGet("EVar2",&amp;b);
+e = a+b;
+LabelSeti("ELabel6",e);
+VarSeti("EVar2",e);
+a = 0;
+VarSeti("EVar1",a);
+LabelSeti("ELabel1",a);
+
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>EButton15</name>
+    <Left>320</Left>
+    <Top>700</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>=</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>#include "stk.h"
+#include "stdio.h"
+#include "math.h"
+#include "stdlib.h"
+#include "string.h"
+
+int sfr      = 0;
+int sonucint = 0;
+char islem;
+int a,b;
+a           = 0;
+b           = 0;
+float sonuc = 0;
+float af    = 0;
+float bf    = 0;
+float data;
+
+VarGet("EVar1",&amp;b);
+VarGet("EVar2",&amp;a);
+
+LabelSeti("ELabel9",b);
+LabelSeti("ELabel8",a);
+
+VarGet("EVar4",&amp;islem);
+
+af = (float)a;
+bf = (float)b;
+
+LabelSetf("ELabel12",af);
+LabelSetf("ELabel11",bf);
+
+
+switch(islem)
+{
+case '+' :
+    sonuc = af+bf;
+    LabelSetf("ELabel4",sonuc);
+    break;
+    
+case '-' : 
+    sonuc = af-bf;
+    LabelSetf("ELabel4",sonuc);
+    break;
+    
+case '*' : 
+    sonuc = af*bf;
+    LabelSetf("ELabel4",sonuc);
+    break;
+    
+case '/' :
+    if(b != 0)
+    {
+      sonuc = af/bf;    
+      LabelSetf("ELabel4",sonuc);
+    }
+    else
+    {
+      LabelSet("ELabel4","Caption","0'a Bölme Hatası!");  
+      return 1; 
+    }
+    break;
+    
+
+    return 1;
+    
+}
+
+/*
+VarSet("EVar1",&amp;sfr);
+VarSet("EVar2",&amp;sfr);
+
+VarGet("EVar3",&amp;data);
+
+VarSet("EVar3",&amp;sonuc);
+LabelSetf("ELabel6",sonuc);
+
+*/
+
+
+</OnUp>
+    <OnDown>#include "stk.h"
+#include "stdio.h"
+#include "math.h"
+#include "stdlib.h"
+
+LabelSet("ELabel4","Visible","1");
+LabelSet("ELabel5","Visible","1");
+
+
+</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="EButton">
+    <name>EButton16</name>
+    <Left>10</Left>
+    <Top>700</Top>
+    <Width>150</Width>
+    <Height>80</Height>
+    <TextAligment>Center</TextAligment>
+    <Locked>True</Locked>
+    <Caption>C</Caption>
+    <SoundOnOff>False</SoundOnOff>
+    <SoundName>Sound1</SoundName>
+    <SoundVolume>40</SoundVolume>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>28</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <Visible>True</Visible>
+    <VisibleDesing>True</VisibleDesing>
+    <Active>True</Active>
+    <PushPull>False</PushPull>
+    <Opacity>100</Opacity>
+    <Color>-1</Color>
+    <ColorTo>-16728065</ColorTo>
+    <Press_Color>-1</Press_Color>
+    <Press_ColorTo>-4144960</Press_ColorTo>
+    <PressFontColor>-1</PressFontColor>
+    <PressCaption>Press Text</PressCaption>
+    <Gradient>Top to Bottom</Gradient>
+    <Static>False</Static>
+    <Permanent>False</Permanent>
+    <Pen_Color>-16777216</Pen_Color>
+    <Pen_Width>1</Pen_Width>
+    <Effect>0</Effect>
+    <EffectTime>100</EffectTime>
+    <Placement>1</Placement>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>#include "stk.h"
+
+VarSet("ReturnPage","Screen1");
+
+ChangeScreenSet("reset");</OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="ELabel">
+    <name>ELabel1</name>
+    <Left>309</Left>
+    <Top>132</Top>
+    <Locked>True</Locked>
+    <Caption>000</Caption>
+    <keyboard>None</keyboard>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>22</FontSize>
+    <Font_Color>-1</Font_Color>
+    <TextAligment>Start</TextAligment>
+    <Visible>True</Visible>
+    <Active>True</Active>
+    <Opacity>100</Opacity>
+    <Static>False</Static>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>
+    </OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="ELabel">
+    <name>ELabel2</name>
+    <Left>228</Left>
+    <Top>132</Top>
+    <Locked>True</Locked>
+    <Caption>#</Caption>
+    <keyboard>None</keyboard>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>22</FontSize>
+    <Font_Color>-1</Font_Color>
+    <TextAligment>Start</TextAligment>
+    <Visible>True</Visible>
+    <Active>True</Active>
+    <Opacity>100</Opacity>
+    <Static>False</Static>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>
+    </OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="ELabel">
+    <name>ELabel4</name>
+    <Left>148</Left>
+    <Top>32</Top>
+    <Locked>True</Locked>
+    <Caption>000</Caption>
+    <keyboard>None</keyboard>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>26</FontSize>
+    <Font_Color>-1</Font_Color>
+    <TextAligment>Start</TextAligment>
+    <Visible>False</Visible>
+    <Active>True</Active>
+    <Opacity>100</Opacity>
+    <Static>False</Static>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>
+    </OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="ELabel">
+    <name>ELabel5</name>
+    <Left>5</Left>
+    <Top>27</Top>
+    <Locked>True</Locked>
+    <Caption>Sonuç:</Caption>
+    <keyboard>None</keyboard>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>26</FontSize>
+    <Font_Color>-1</Font_Color>
+    <TextAligment>Start</TextAligment>
+    <Visible>False</Visible>
+    <Active>True</Active>
+    <Opacity>100</Opacity>
+    <Static>False</Static>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>
+    </OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+  <Controls ID="ELabel">
+    <name>ELabel6</name>
+    <Left>14</Left>
+    <Top>130</Top>
+    <Locked>True</Locked>
+    <Caption>000</Caption>
+    <keyboard>None</keyboard>
+    <FontName>Roboto</FontName>
+    <FontName2>
+    </FontName2>
+    <FontType>System Font</FontType>
+    <FontSize>22</FontSize>
+    <Font_Color>-1</Font_Color>
+    <TextAligment>Start</TextAligment>
+    <Visible>True</Visible>
+    <Active>True</Active>
+    <Opacity>100</Opacity>
+    <Static>False</Static>
+    <Tag>255</Tag>
+    <Order />
+    <OnUp>
+    </OnUp>
+    <OnDown>
+    </OnDown>
+    <OnClick>
+    </OnClick>
+    <OnPress>
+    </OnPress>
+  </Controls>
+</AirPanelPC>
+~SCREEN:Screen1~FSCREEN:
+<?xml version="1.0" encoding="utf-8"?>
+<AirPanelPC>
+  <Controls ID="Options">
+    <DeviceComPort>
+    </DeviceComPort>
+    <DeviceBautRate>115200</DeviceBautRate>
+    <UploadInterface>ttl</UploadInterface>
+    <ofs>Screen1</ofs>
+    <StartVideoStorage>Flash</StartVideoStorage>
+  </Controls>
+  <Controls ID="Screen">
+    <OnStart>
+    </OnStart>
+    <Functions>
+    </Functions>
+    <BgColor>-40121</BgColor>
+    <Name>reset</Name>
+    <Rotate>Vertical</Rotate>
+    <Background_Image>
+    </Background_Image>
+    <BackgroundPictureHex>
+    </BackgroundPictureHex>
+  </Controls>
+  <Controls ID="ETimer">
+    <name>ETimer1</name>
+    <Locked>False</Locked>
+    <Left>3</Left>
+    <Top>0</Top>
+    <Interval>4000</Interval>
+    <Enable>True</Enable>
+    <event>#include "stk.h"
+
+char data[200];
+VarGet("ReturnPage",data);
+ChangeScreenSet(data);</event>
+    <Modifiers>Private</Modifiers>
+  </Controls>
+  <Controls ID="ELabelBox">
+    <name>ELabelBox1</name>
+    <Width>450</Width>
+    <Height>300</Height>
+    <Left>18</Left>
+    <Top>250</Top>
+    <Locked>False</Locked>
+    <Caption>İşlemler Sıfırlandı</Caption>
+    <keyboard>None</keyboard>
+    <FontName>Roboto</FontName>
+    <FontSize>48</FontSize>
+    <Font_Color>-16777216</Font_Color>
+    <TextAligment>Center</TextAligment>
+    <Visible>True</Visible>
+    <Active>True</Active>
+    <Opacity>20</Opacity>
+    <Static>False</Static>
+    <Tag>255</Tag>
+    <Order />
+  </Controls>
+</AirPanelPC>
+~SCREEN:reset~FSCREEN:
