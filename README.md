@@ -16,8 +16,6 @@
 |---|---|
 | `hesapmakinesi.ahi` | Ekran tasarımını ve tuşların C kodunu içeren AirHMI projesi |
 
-> `otomatikyemleme2` adlı dosya ve klasör bu projeye değil, [HMI_AutoIrrigation-Feeding](https://github.com/ismailesatucmak/HMI_AutoIrrigation-Feeding) projesine aittir.
-
 ## Kullanım
 
 1. `hesapmakinesi.ahi` dosyasını AirHMI tasarım programıyla açın.
